@@ -344,7 +344,7 @@
 [submodule "retrogroup"]
 	path = retrogroup
 	url = https://github.com/wlandau/retrogroup
-	branch = *release
+	branch = 0.0.3
 [submodule "riem"]
 	path = riem
 	url = https://github.com/ropensci/riem
