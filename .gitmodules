@@ -287,7 +287,7 @@
 [submodule "parlayapiR"]
 	path = parlayapiR
 	url = https://github.com/JacobiusMakes/parlayapiR
-	branch = *release
+	branch = v0.1.4
 [submodule "permittimelines"]
 	path = permittimelines
 	url = https://github.com/asafichaki/permittimelines
