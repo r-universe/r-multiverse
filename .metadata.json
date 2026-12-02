@@ -256,6 +256,10 @@
     "releasetag": true
   },
   {
+    "package": "parlayapiR",
+    "releasetag": true
+  },
+  {
     "package": "permittimelines",
     "releasetag": true
   },

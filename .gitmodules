@@ -284,6 +284,10 @@
 	path = onetime
 	url = https://github.com/hughjonesd/onetime
 	branch = CRAN-0.2.0
+[submodule "parlayapiR"]
+	path = parlayapiR
+	url = https://github.com/JacobiusMakes/parlayapiR
+	branch = *release
 [submodule "permittimelines"]
 	path = permittimelines
 	url = https://github.com/asafichaki/permittimelines
