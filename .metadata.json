@@ -308,6 +308,10 @@
     "releasetag": true
   },
   {
+    "package": "retrogroup",
+    "releasetag": true
+  },
+  {
     "package": "riem",
     "releasetag": true
   },

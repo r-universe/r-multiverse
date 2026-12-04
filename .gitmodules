@@ -341,6 +341,10 @@
 	path = retroglyph
 	url = https://github.com/wlandau/retroglyph
 	branch = 0.0.12
+[submodule "retrogroup"]
+	path = retrogroup
+	url = https://github.com/wlandau/retrogroup
+	branch = *release
 [submodule "riem"]
 	path = riem
 	url = https://github.com/ropensci/riem
