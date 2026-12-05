@@ -102,7 +102,7 @@
 [submodule "cidian"]
 	path = cidian
 	url = https://github.com/Yousa-Mirage/r-cidian
-	branch = v0.1.0
+	branch = v0.2.0
 [submodule "cli"]
 	path = cli
 	url = https://github.com/r-lib/cli
