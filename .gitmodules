@@ -303,7 +303,7 @@
 [submodule "polarsreadstat"]
 	path = polarsreadstat
 	url = https://github.com/Yousa-Mirage/r-polars-readstat
-	branch = *release
+	branch = v0.2.0
 [submodule "posterior"]
 	path = posterior
 	url = https://github.com/stan-dev/posterior
