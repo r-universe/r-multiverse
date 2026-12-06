@@ -300,6 +300,10 @@
 	path = polars0
 	url = https://github.com/rpolars/r-polars0
 	branch = v1.0.0
+[submodule "polarsreadstat"]
+	path = polarsreadstat
+	url = https://github.com/Yousa-Mirage/r-polars-readstat
+	branch = *release
 [submodule "posterior"]
 	path = posterior
 	url = https://github.com/stan-dev/posterior

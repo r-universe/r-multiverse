@@ -272,6 +272,10 @@
     "releasetag": true
   },
   {
+    "package": "polarsreadstat",
+    "releasetag": true
+  },
+  {
     "package": "posterior",
     "releasetag": true
   },
