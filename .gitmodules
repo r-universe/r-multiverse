@@ -456,7 +456,7 @@
 [submodule "unigd"]
 	path = unigd
 	url = https://github.com/nx10/unigd
-	branch = v0.2.0
+	branch = v1.0.0
 [submodule "vctrs"]
 	path = vctrs
 	url = https://github.com/r-lib/vctrs
