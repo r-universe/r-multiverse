@@ -319,7 +319,7 @@
 [submodule "projpred"]
 	path = projpred
 	url = https://github.com/stan-dev/projpred
-	branch = v3.0.0
+	branch = v3.1.0
 [submodule "prophet"]
 	path = prophet
 	url = https://github.com/facebook/prophet
