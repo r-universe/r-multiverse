@@ -234,7 +234,7 @@
 [submodule "litedown"]
 	path = litedown
 	url = https://github.com/yihui/litedown
-	branch = v1.0
+	branch = v1.1
 [submodule "loneliness"]
 	path = loneliness
 	url = https://github.com/humaniverse/loneliness
