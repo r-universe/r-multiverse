@@ -403,7 +403,7 @@
 [submodule "stanli"]
 	path = stanli
 	url = https://github.com/seantalts/stanli
-	branch = v0.41.0
+	branch = v0.42.0
 	subdir = r
 [submodule "stantargets"]
 	path = stantargets
