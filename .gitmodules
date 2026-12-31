@@ -154,7 +154,7 @@
 [submodule "ferry"]
 	path = ferry
 	url = https://github.com/Yousa-Mirage/ferry
-	branch = *release
+	branch = v0.1.1
 [submodule "geoarrow"]
 	path = geoarrow
 	url = https://github.com/geoarrow/geoarrow-r
