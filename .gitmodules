@@ -151,6 +151,10 @@
 	path = ecoXCorr
 	url = https://github.com/Nmoiroux/ecoXCorr
 	branch = v0.2.2
+[submodule "ferry"]
+	path = ferry
+	url = https://github.com/Yousa-Mirage/ferry
+	branch = *release
 [submodule "geoarrow"]
 	path = geoarrow
 	url = https://github.com/geoarrow/geoarrow-r

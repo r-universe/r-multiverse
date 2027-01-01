@@ -116,6 +116,10 @@
     "releasetag": true
   },
   {
+    "package": "ferry",
+    "releasetag": true
+  },
+  {
     "package": "geoarrow",
     "releasetag": true
   },
